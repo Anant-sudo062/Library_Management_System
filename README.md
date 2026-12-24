@@ -57,7 +57,7 @@ The system has an administrator/librarian interface for managing books, maintain
 - [x] MongoDB Atlas deployment setup
 - [x] Database user and network access configuration
 - [x] Mongoose database connection
-- [ ] Database models and schemas
+- [x] Database models and schemas
 - [ ] Authentication system
 - [ ] Backend API development
 - [ ] Frontend development
@@ -80,7 +80,7 @@ Make sure you have installed:
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Anant-sudo062/Library_Management_System.git
 ```
 
 **2. Navigate to the backend directory**
